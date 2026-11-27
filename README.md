@@ -29,7 +29,7 @@ Hello! I'm **Magivanth**, an enthusiastic undergraduate student at **Bannari Amm
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,javascript&theme=dark" />
 
 </div>
 
